@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tech Hub - Technology for a Greener Future</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero-section { 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1350&q=80'); 
+            background-size: cover;
+            background-position: center;
+            color: white; 
+            padding: 120px 0; 
+            text-align: center; 
+        }
+        .solution-card { 
+            border: none; 
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+            transition: 0.3s; 
+        }
+        .solution-card:hover { transform: translateY(-10px); }
+        .btn-success { padding: 12px 30px; border-radius: 30px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Green Tech Hub</h1>
+            <p class="lead fs-3">Technology for a Greener Future</p>
+            <a href="#contact" class="btn btn-success btn-lg mt-3">Hợp Tác Ngay</a>
+        </div>
+    </header>
+
+    <section class="container my-5 py-5">
+        <h2 class="text-center fw-bold mb-5">Giải Pháp Công Nghệ Xanh</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 solution-card p-4 text-center">
+                    <div class="mb-3 text-success"><i class="fs-1">☀️</i></div>
+                    <h3 class="h4 fw-bold">Solar Energy</h3>
+                    <p class="text-muted">Hệ thống pin năng lượng mặt trời hiệu suất cao cho mọi công trình.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 solution-card p-4 text-center">
+                    <div class="mb-3 text-success"><i class="fs-1">♻️</i></div>
+                    <h3 class="h4 fw-bold">Waste Management</h3>
+                    <p class="text-muted">Công nghệ xử lý và tái chế rác thải thông minh, giảm thiểu phát thải.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 solution-card p-4 text-center">
+                    <div class="mb-3 text-success"><i class="fs-1">💧</i></div>
+                    <h3 class="h4 fw-bold">Smart Irrigation</h3>
+                    <p class="text-muted">Hệ thống tưới tiêu tự động dựa trên cảm biến độ ẩm đất và thời tiết.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-light py-5">
+        <div class="container" style="max-width: 700px;">
+            <div class="card p-4 shadow-sm border-0">
+                <h2 class="text-center fw-bold mb-4">Liên Hệ Đối Tác</h2>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Họ và Tên</label>
+                        <input type="text" class="form-control form-control-lg" placeholder="Nhập họ tên của bạn..." required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Email Liên Hệ</label>
+                        <input type="email" class="form-control form-control-lg" placeholder="email@example.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Lời Nhắn / Đề Xuất</label>
+                        <textarea class="form-control form-control-lg" rows="4" placeholder="Bạn quan tâm đến dự án nào?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success btn-lg w-100 shadow-sm">Gửi Yêu Cầu Tư Vấn</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">© 2026 Green Tech Hub Project - Technology for a Greener Future</p>
+            <small class="text-secondary">Môn: Công cụ và môi trường phát triển phần mềm</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
